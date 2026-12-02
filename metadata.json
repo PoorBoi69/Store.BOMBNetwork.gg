@@ -1,0 +1,6 @@
+{
+  "name": "BoxPVP Store",
+  "description": "Official BoxPVP Minecraft server webstore featuring Elite, Master, and Legend lifetime ranks and OG, Gear, VIP, and Limited Winter crate keys.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
